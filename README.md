@@ -27,5 +27,14 @@ The system allows users to browse products, manage shopping carts, and place ord
 - **Git & GitHub**
 
 ---
-
+E-commerce-project/
+│
+├── Controllers/ # MVC Controllers
+├── Models/ # Data models and entities
+├── Views/ # Razor views
+├── wwwroot/ # Static files (CSS, JS, images)
+├── Data/ # Database context
+├── Repositories/ # Repository pattern implementation
+├── appsettings.json # Configuration file
+└── Program.cs # Entry point
 ## ⚙️ Project Structure
