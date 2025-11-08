@@ -1,0 +1,172 @@
+﻿@* @model ModelClasses.ProductVM
+
+@if (TempData["AlertMessage"] != null)
+{
+        <div class="alert text-black fw-bold">
+            @TempData["AlertMessage"]
+            <button type="button" class="mainbtn" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+}
+
+<div class="container">
+    <main role="main" class="pb-3">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1 class="fw-bold text-black">Create Product</h1>
+            <a class="btn fw-bold mainbtn" asp-action="Index">Back to List</a>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <form asp-action="Create" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="card border-0">
+                        <div class="card-body">
+                        
+                            <div class="mb-3">
+                                <label asp-for="Product.Name" class="form-label fw-bold text-black"></label>
+                                <input asp-for="Product.Name" class="form-control" placeholder="Product Name" />
+                                <span asp-validation-for="Product.Name" class="text-danger"></span>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Product.Price" class="form-label fw-bold text-black"></label>
+                                <input asp-for="Product.Price" class="form-control" placeholder="Price" />
+                                <span asp-validation-for="Product.Price" class="text-danger"></span>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-bold text-black">Category</label>
+                                <select asp-for="Product.CategoryId" 
+                                        asp-items="@Model.CategoriesList" 
+                                        class="form-select form-select-lg">
+                                    <option value="" disabled selected>-- Select Category --</option>
+                                </select>
+                                <span asp-validation-for="Product.CategoryId" class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-4">
+                                <label asp-for="Product.Description" class="form-label fw-bold text-black"></label>
+                                <textarea asp-for="Product.Description" 
+                                          class="form-control form-control-lg" 
+                                          rows="4"
+                                          placeholder="Enter product description"></textarea>
+                                <span asp-validation-for="Product.Description" class="text-danger small"></span>
+                            </div>
+
+                         <div class="mb-4">
+    <label class="form-label fw-bold text-black">Inventory Name</label>
+    <input asp-for="Inventory.Name" class="form-control" placeholder="Warehouse Stock" />
+    <span asp-validation-for="Inventory.Name" class="text-danger"></span>
+</div>
+
+<div class="mb-4">
+    <label class="form-label fw-bold text-black">Stock Price</label>
+    <input asp-for="Inventory.ProductPrice" class="form-control" placeholder="0.00" />
+    <span asp-validation-for="Inventory.ProductPrice" class="text-danger"></span>
+</div>
+
+<div class="mb-4">
+    <label class="form-label fw-bold text-black">Quantity in Stock</label>
+    <input asp-for="Inventory.Quantity" class="form-control" placeholder="100" />
+    <span asp-validation-for="Inventory.Quantity" class="text-danger"></span>
+</div>
+
+                            <div class="mb-4">
+                                <label asp-for="Product.Homeimage" class="form-label fw-bold text-black"></label>
+                                <input asp-for="Product.Homeimage" 
+                                       class="form-control form-control-lg" 
+                                       placeholder="Enter main image URL" />
+                                <span asp-validation-for="Product.Homeimage" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="card-footer bg-transparent border-0 pt-4">
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-lg mainbtn fw-bold py-3">
+                                    <i class="fas fa-plus-circle me-2"></i>Create Product
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</div> *@
+
+
+
+@model ModelClasses.Product
+
+@if (TempData["AlertMessage"] != null)
+{
+        <div class="alert text-black fw-bold">
+            @TempData["AlertMessage"]
+            <button type="button" class="mainbtn" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+}
+
+<div class="container">
+    <main role="main" class="pb-3">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1 class="fw-bold text-black">Create Product</h1>
+            <a class="btn fw-bold mainbtn" asp-action="Index">Back to List</a>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <form asp-action="Create" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="card border-0">
+                        <div class="card-body">
+                            <div class="mb-4">
+                                <label asp-for="Name" class="form-label fw-bold text-black"></label>
+                                <input asp-for="Name" class="form-control form-control-lg" placeholder="Product Name" />
+                                <span asp-validation-for="Name" class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-4">
+                                <label asp-for="Description" class="form-label fw-bold text-black"></label>
+                                <textarea asp-for="Description" class="form-control form-control-lg" 
+                                        rows="4" placeholder="Enter product description"></textarea>
+                                <span asp-validation-for="Description" class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-bold text-black">Category</label>
+                                <select asp-for="CategoryId" asp-items="@ViewBag.Categories" 
+                                        class="form-select form-select-lg">
+                                    <option value="" disabled selected>-- Select Category --</option>
+                                </select>
+                                <span asp-validation-for="CategoryId" class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-4">
+                                <label asp-for="HomeImage" class="form-label fw-bold text-black"></label>
+                                <input asp-for="HomeImage" class="form-control form-control-lg" 
+                                       placeholder="Enter image URL" />
+                                <span asp-validation-for="HomeImage" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="card-footer bg-transparent border-0 pt-4">
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-lg mainbtn fw-bold py-3">
+                                    <i class="fas fa-plus-circle me-2"></i>Create Product
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</div>
+
+@section Scripts {
+    @{
+                <partial name="_ValidationScriptsPartial" />
+    }
+}

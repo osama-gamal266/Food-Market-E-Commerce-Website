@@ -1,0 +1,51 @@
+﻿@model ModelClasses.viewModel.Register
+
+<div class="container">
+    <main role="main" class="pb-3">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-black position-relative loghead">Register</h1>
+        </div>
+        <form asp-controller="Account" asp-action="Register" method="post" class="auth-form mx-auto" style="max-width: 600px;">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-4"></div>
+
+            <div class="row">
+                <div class="col-md-6 mb-4">
+    <label asp-for="FirstName" class="form-label fw-bold text-black"></label>
+    <input asp-for="FirstName" type="text" class="form-control login" placeholder="First Name" />
+    <span asp-validation-for="FirstName" class="text-danger"></span>
+</div><div class="col-md-6 mb-4">
+    <label asp-for="LastName" class="form-label fw-bold text-black"></label>
+    <input asp-for="LastName" type="text" class="form-control login" placeholder="Last Name" />
+    <span asp-validation-for="LastName" class="text-danger"></span>
+</div>
+               
+                <div class="col-md-6 mb-4">
+                    <label asp-for="Email" class="form-label fw-bold text-black">Email Address</label>
+                    <input asp-for="Email" type="email" class="form-control login" placeholder="Email Address" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+               <div class="col-md-6 mb-4">
+    <label asp-for="State" class="form-label fw-bold text-black"></label>
+    <input asp-for="State" type="text" class="form-control login" placeholder="State" />
+    <span asp-validation-for="State" class="text-danger"></span>
+</div>
+                <div class="col-md-6 mb-4">
+                    <label asp-for="Password" class="form-label fw-bold text-black">Password</label>
+                    <input asp-for="Password" type="password" class="form-control login" placeholder="Password" />
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-5">
+                    <label asp-for="ConfirmPassword" class="form-label fw-bold text-black">Confirm Password</label>
+                    <input asp-for="ConfirmPassword" type="password" class="form-control login" placeholder="Confirm Password" />
+                    <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                </div>
+            </div>
+
+            <button type="submit" class="btn mainbtn w-100 py-3 fw-bold">Submit</button>
+        </form>
+    </main>
+</div>
+
+@section Scripts {
+        <partial name="_ValidationScriptsPartial" />
+}

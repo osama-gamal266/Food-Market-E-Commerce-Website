@@ -1,0 +1,35 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options directory
+.vs/
+
+# ASP.NET temporary files
+[Bb]uild/
+[Rr]elease/
+[Dd]ebug/
+x64/
+x86/
+
+# Logs
+*.log
+
+# Database files
+*.mdf
+*.ldf
+
+# Environment files
+.env
+
+# Publish output
+/wwwroot/lib/
+/node_modules/
+/dist/
+/packages/

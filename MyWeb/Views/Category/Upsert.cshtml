@@ -1,0 +1,69 @@
+﻿@model ModelClasses.Category
+
+
+@if (TempData["AlertMessage"] != null)
+{
+        <div class="alert text-black fw-bold" >
+            @TempData["AlertMessage"]
+            <button type="button" class="mainbtn" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+}
+@{
+	var action = "Create";
+}
+@if (Model?.Id != 0&& Model?.Id != null)
+{
+	action = "Edit";
+}
+<div class="container">
+    <main role="main" class="pb-3">
+		<div class="d-flex justify-content-between align-items-center mb-4">
+			<h1 class="fw-bold text-black">@action Category</h1>
+			<a class="btn fw-bold mainbtn" asp-action="Index">Back to List</a>
+		</div>
+
+		<div class="row justify-content-center">
+    <div class="col-md-8">
+                <form asp-action="Upsert" method="post" enctype="multipart/form-data">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                    
+                    <input type="hidden" asp-for="Id" />
+
+                    <div class="card border-0">
+                        <div class="card-body">
+                          
+                            <div class="mb-3">
+                                <label asp-for="Name" class="form-label fw-bold text-black"></label>
+                                <input asp-for="Name" class="form-control" placeholder="Enter category name" />
+                                <span asp-validation-for="Name" class="text-danger"></span>
+                            </div>
+
+                          
+                           <div class="mb-3">
+    <label asp-for="ImageUrl" class="form-label fw-bold text-black">Category Image</label>
+    <input type="text" asp-for="ImageUrl" class="form-control" /> 
+    <span asp-validation-for="ImageUrl" class="text-danger"></span>
+</div>
+
+                    
+                        <div class="card-footer bg-transparent border-0">
+                            <div class="d-flex gap-2 justify-content-end">
+                                @if (Model?.Id != 0)
+                                {
+                                        <a asp-action="Index" class="btn fw-bold mainbtn">Cancel</a>
+                                }
+                                <button type="submit" class="btn fw-bold mainbtn">@action</button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</div>
+
+@section Scripts {
+    @{
+                <partial name="_ValidationScriptsPartial" />
+    }
+}

@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.35806.103
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseAccess", "DatabaseAccess\DatabaseAccess.csproj", "{097AFA7F-D20D-4DDF-B674-F8EE74D709E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModelClasses", "ModelClasses\ModelClasses.csproj", "{B819D167-A0AD-42D0-8F47-39C035EC8830}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyWeb", "MyWeb\MyWeb.csproj", "{03FFFD04-F09D-4469-87F0-FD7312434DCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{097AFA7F-D20D-4DDF-B674-F8EE74D709E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{097AFA7F-D20D-4DDF-B674-F8EE74D709E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{097AFA7F-D20D-4DDF-B674-F8EE74D709E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{097AFA7F-D20D-4DDF-B674-F8EE74D709E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B819D167-A0AD-42D0-8F47-39C035EC8830}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B819D167-A0AD-42D0-8F47-39C035EC8830}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B819D167-A0AD-42D0-8F47-39C035EC8830}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B819D167-A0AD-42D0-8F47-39C035EC8830}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03FFFD04-F09D-4469-87F0-FD7312434DCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03FFFD04-F09D-4469-87F0-FD7312434DCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03FFFD04-F09D-4469-87F0-FD7312434DCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03FFFD04-F09D-4469-87F0-FD7312434DCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {080E58AD-B8B1-4EE9-ACDF-E779E118E0DC}
+	EndGlobalSection
+EndGlobal

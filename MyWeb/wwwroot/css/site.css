@@ -1,0 +1,213 @@
+/*html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}*/
+
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1493770348161-369560ae357d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Updated Navbar Styles Only */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.98) !important; /* Pure black background */
+    backdrop-filter: blur(5px);
+    border-bottom: 2px solid #FF6B35 !important; /* Orange accent line */
+}
+
+.nav-link {
+    color: #f8f9fa !important;
+    letter-spacing: 0.5px;
+    position: relative;
+    padding: 0.5rem 1.2rem !important;
+    transition: all 0.3s ease;
+}
+
+    .nav-link:hover {
+        color: #FF6B35 !important; /* Orange hover color */
+    }
+
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: #FF6B35; /* Orange underline */
+        transition: width 0.3s ease;
+    }
+
+    .nav-link:hover::after {
+        width: 100%;
+    }
+
+.logo {
+    max-height: 45px;
+   border-radius:50%
+}
+
+.navbar-brand span {
+    font-family: 'Arial Rounded MT Bold', sans-serif;
+    letter-spacing: 1.5px;
+    color: #FF6B35 !important;
+}
+
+
+.navbar .mainbtn {
+    background-image: linear-gradient(to right, #FF6B35, #E94E1B);
+    color: white !important;
+    border-radius: 4px;
+    padding: 0.5rem 1.5rem;
+}
+
+    .navbar .mainbtn:hover {
+        background-image: linear-gradient(to right, #E94E1B, #C64515);
+        color: white !important;
+        transform: translateY(-1px);
+    }
+
+.product-card {
+    transition: transform 0.3s ease;
+    background: rgba(255,255,255,0.05) !important;
+    border: 1px solid rgba(255,107,53,0.3) !important;
+}
+
+    .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(255,107,53,0.2);
+    }
+
+    .product-card img {
+        height: 250px;
+        object-fit: cover;
+        border-bottom: 2px solid #FF6B35;
+    }
+
+#contact .card {
+    backdrop-filter: blur(10px);
+}
+
+.form-control.bg-transparent {
+    border: 1px solid #FF6B35;
+}
+
+    .form-control.bg-transparent:focus {
+        border-color: #FF6B35;
+        box-shadow: 0 0 0 0.25rem rgba(255,107,53,0.25);
+    }
+main {
+    background-color: rgba(245, 245, 245, 0.1) !important; 
+    border-radius: 8px;
+    padding: 2rem;
+    margin-top: 2rem;
+    backdrop-filter: blur(5px);
+    box-shadow: none;
+}
+
+
+.mainbtn {
+    background-image: linear-gradient(to right, #C64E00,#E35A00, #F48018);
+    color:black;
+    border: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    z-index: 2;
+    position: relative;
+}
+
+
+    .mainbtn:hover {
+        color: #D2D5D8;
+    }
+
+
+.card {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: none !important;
+    color: #fff;
+    backdrop-filter: blur(3px);
+}
+
+    .card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+.icons img {
+    width: 60px;
+    transition: 0.5s;
+}
+
+    .icons img:hover {
+        transform: translateY(-10px);
+    }
+
+.loghead {
+    display: inline-block;
+    position: relative;
+}
+
+    .loghead::after {
+        content: '';
+        height: 3px;
+        width: 100%;
+        background: black;
+        position: absolute;
+        left: 0;
+        top: 100%;
+        margin-top: 1rem;
+    }
+
+.login {
+    outline: none;
+    border: none;
+    background-color: transparent;
+    color: orangered;
+    border-bottom: solid orangered 1px;
+    padding: 10px 0;
+    width: 300px;
+}
+    .login:hover {
+        outline: none;
+        border: none;
+        background-color: transparent;
+        color: orangered;
+        border-bottom: solid orangered 1px;
+        padding: 10px 0;
+        width: 300px;
+    }
+
+.register-link {
+    color: orangered;
+}
